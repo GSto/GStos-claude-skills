@@ -32,6 +32,20 @@
         "options",
         "claude-code"
       ]
+    },
+    {
+      "name": "design",
+      "source": "./plugins/design",
+      "description": "Design review for web pages and apps: find and fix AI-design tells, then compare before and after",
+      "category": "design",
+      "tags": [
+        "design",
+        "ui",
+        "frontend",
+        "review",
+        "screenshots",
+        "before-after"
+      ]
     }
   ]
 }
