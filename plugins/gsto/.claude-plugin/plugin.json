@@ -1,7 +1,7 @@
 {
   "name": "gsto",
-  "description": "Glenn Stovall's workflow tools for Claude Code: research options before committing to a plan",
-  "version": "0.1.0",
+  "description": "Glenn Stovall's workflow tools for Claude Code: research options before committing to a plan, and find and fix AI-design tells in web pages",
+  "version": "0.2.0",
   "author": {
     "name": "Glenn Stovall",
     "url": "https://github.com/GSto"

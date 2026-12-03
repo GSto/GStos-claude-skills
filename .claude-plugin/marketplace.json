@@ -23,22 +23,14 @@
     {
       "name": "gsto",
       "source": "./plugins/gsto",
-      "description": "Glenn Stovall's workflow tools for Claude Code: research options before committing to a plan",
+      "description": "Glenn Stovall's workflow tools for Claude Code: research options before committing to a plan, and find and fix AI-design tells in web pages",
       "category": "workflow",
       "tags": [
         "workflow",
         "research",
         "planning",
         "options",
-        "claude-code"
-      ]
-    },
-    {
-      "name": "design",
-      "source": "./plugins/design",
-      "description": "Design review for web pages and apps: find and fix AI-design tells, then compare before and after",
-      "category": "design",
-      "tags": [
+        "claude-code",
         "design",
         "ui",
         "frontend",
