@@ -21,16 +21,24 @@
       ]
     },
     {
-      "name": "gsto",
-      "source": "./plugins/gsto",
-      "description": "Glenn Stovall's workflow tools for Claude Code: research options before committing to a plan, and find and fix AI-design tells in web pages",
+      "name": "scout",
+      "source": "./plugins/scout",
+      "description": "Research and present options before any plan or implementation",
       "category": "workflow",
       "tags": [
         "workflow",
         "research",
         "planning",
         "options",
-        "claude-code",
+        "claude-code"
+      ]
+    },
+    {
+      "name": "unslop-design",
+      "source": "./plugins/unslop-design",
+      "description": "Find and fix AI-design tells in web pages, with before/after screenshots",
+      "category": "design",
+      "tags": [
         "design",
         "ui",
         "frontend",

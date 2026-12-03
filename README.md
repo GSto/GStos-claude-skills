@@ -7,13 +7,19 @@ A Claude Code plugin marketplace. Skills I use in my own work, packaged so they 
 ```bash
 claude plugin marketplace add GSto/GStos-claude-skills
 claude plugin install writing@gstos-claude-skills
+claude plugin install scout@gstos-claude-skills
+claude plugin install unslop-design@gstos-claude-skills
 ```
+
+Each plugin installs on its own; take only the ones you want.
 
 Or from inside a session:
 
 ```
 /plugin marketplace add GSto/GStos-claude-skills
 /plugin install writing@gstos-claude-skills
+/plugin install scout@gstos-claude-skills
+/plugin install unslop-design@gstos-claude-skills
 ```
 
 To pin it to a single project instead of your whole account, add `--scope project` — it writes the dependency into that project's `.claude/settings.json` so it travels with the repo.
@@ -36,15 +42,15 @@ This one is deliberately not neutral. It encodes my taste. Fork it and change th
 
 It exists because the opposite is the default failure mode. Asked to audit citations, a model will helpfully volunteer corrections from memory that read exactly like findings and have not been checked. This skill makes that impossible to do by accident, and `cite` is explicitly barred from doing it at all.
 
-### `gsto`
+### `scout`
 
-Workflow tools for working with Claude Code, plus design review for web pages and apps.
-
-**`/gsto:scout`** — Research and present options before any plan or implementation. At the start of a non-trivial task, it goes and finds out how the thing is actually done, then returns 2–4 real options, the concrete tradeoff for each, anything surprising it turned up, the questions it needs answered, and a recommendation with a confidence level. It does not plan or implement until you've picked one.
+**`/scout:scout`** — Research and present options before any plan or implementation. At the start of a non-trivial task, it goes and finds out how the thing is actually done, then returns 2–4 real options, the concrete tradeoff for each, anything surprising it turned up, the questions it needs answered, and a recommendation with a confidence level. It does not plan or implement until you've picked one.
 
 It interrupts the instinct to start issuing instructions before anyone has checked how the problem is usually solved.
 
-**`/gsto:unslop-design`** — Audits a page for the tells of AI-generated design and fixes them: bright gradients, emoji used as icons, Inter, too many cards, left-border status stripes, scattered radii and accent colors, and wordy copy (subtitles under every heading, hints on obvious controls, pep-talk sentences, stats nobody acts on). Runs as an approve-each-finding list or fixes everything directly. It screenshots before and after, and checks at least one non-default state to confirm scripts still run.
+### `unslop-design`
+
+**`/unslop-design:unslop-design`** — Audits a page for the tells of AI-generated design and fixes them: bright gradients, emoji used as icons, Inter, too many cards, left-border status stripes, scattered radii and accent colors, and wordy copy (subtitles under every heading, hints on obvious controls, pep-talk sentences, stats nobody acts on). Runs as an approve-each-finding list or fixes everything directly. It screenshots before and after, and checks at least one non-default state to confirm scripts still run.
 
 It ships with a before/after viewer (slider, side by side, flip) driven by a `shots.json` file, plus `shoot.sh`, which takes headless Chrome screenshots and can click into a state first. Screenshots work best with the Chrome DevTools MCP; `shoot.sh` covers the gap without it.
 

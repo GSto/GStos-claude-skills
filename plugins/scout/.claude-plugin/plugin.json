@@ -1,0 +1,11 @@
+{
+  "name": "scout",
+  "description": "Research and present options before any plan or implementation",
+  "version": "1.0.0",
+  "author": {
+    "name": "Glenn Stovall",
+    "url": "https://github.com/GSto"
+  },
+  "homepage": "https://github.com/GSto/GStos-claude-skills",
+  "license": "MIT"
+}
