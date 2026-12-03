@@ -1,14 +1,14 @@
-# GSto's Claude Skills
+# GSto Plugin Emporium and Warehouse
 
 A Claude Code plugin marketplace. Skills I use in my own work, packaged so they travel between machines and projects.
 
 ## Install
 
 ```bash
-claude plugin marketplace add GSto/GStos-claude-skills
-claude plugin install writing@gstos-claude-skills
-claude plugin install scout@gstos-claude-skills
-claude plugin install unslop-design@gstos-claude-skills
+claude plugin marketplace add GSto/gsto-plugin-emporium-and-warehouse
+claude plugin install writing@gsto-plugin-emporium-and-warehouse
+claude plugin install scout@gsto-plugin-emporium-and-warehouse
+claude plugin install unslop-design@gsto-plugin-emporium-and-warehouse
 ```
 
 Each plugin installs on its own; take only the ones you want.
@@ -16,10 +16,10 @@ Each plugin installs on its own; take only the ones you want.
 Or from inside a session:
 
 ```
-/plugin marketplace add GSto/GStos-claude-skills
-/plugin install writing@gstos-claude-skills
-/plugin install scout@gstos-claude-skills
-/plugin install unslop-design@gstos-claude-skills
+/plugin marketplace add GSto/gsto-plugin-emporium-and-warehouse
+/plugin install writing@gsto-plugin-emporium-and-warehouse
+/plugin install scout@gsto-plugin-emporium-and-warehouse
+/plugin install unslop-design@gsto-plugin-emporium-and-warehouse
 ```
 
 To pin it to a single project instead of your whole account, add `--scope project` — it writes the dependency into that project's `.claude/settings.json` so it travels with the repo.

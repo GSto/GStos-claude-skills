@@ -1,6 +1,6 @@
 {
-  "name": "gstos-claude-skills",
-  "description": "Glenn Stovall's Claude Code skills: writing, editing, and workflow tools used in real projects, packaged to travel between machines.",
+  "name": "gsto-plugin-emporium-and-warehouse",
+  "description": "GSto Plugin Emporium and Warehouse: Glenn Stovall's Claude Code skills for writing, editing, research, and design review, packaged to travel between machines.",
   "owner": {
     "name": "Glenn Stovall",
     "url": "https://github.com/GSto"
